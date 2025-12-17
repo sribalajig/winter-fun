@@ -1,0 +1,2 @@
+"""Rank winters command module."""
+

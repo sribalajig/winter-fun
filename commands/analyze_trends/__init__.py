@@ -1,0 +1,2 @@
+"""Analyze trends command module."""
+
